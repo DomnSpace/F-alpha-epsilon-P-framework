@@ -1,3 +1,12 @@
+# Copyright (c) 2025-2026 Dominik Ortler. All commercial and patent rights reserved.
+# Licensed for Academic & Noncommercial Research Only (Zero Patent Grant) — see LICENSE.
+#
+# Provenance Note (August 2025): Retained as a dated benchmark between the author's
+# Concretion-Ingression-Involution (CIV) analytical specification (cutoff-free
+# reciprocal bottleneck duality and exact J^2 = id involution) and mid-2025 LLM
+# code generation, which substituted stock quantile clipping, rolling averages,
+# and flat 1/3 linear sums where it could not synthesize the underlying geometry.
+#
 # This cell creates a ready-to-run Jupyter/Colab notebook (.ipynb)
 # that implements the full F–α–ε–P framework as a reusable blueprint.
 # The notebook includes explanations, code, calculations, and visualizations.
